@@ -1,0 +1,11 @@
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\bin\Debug\APP_CARTELA.exe.config
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\bin\Debug\APP_CARTELA.exe
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\bin\Debug\APP_CARTELA.pdb
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\obj\Debug\APP_CARTELA.csproj.AssemblyReference.cache
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\obj\Debug\APP_CARTELA.Form1.resources
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\obj\Debug\APP_CARTELA.Properties.Resources.resources
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\obj\Debug\APP_CARTELA.csproj.GenerateResource.cache
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\obj\Debug\APP_CARTELA.csproj.CoreCompileInputs.cache
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\obj\Debug\APP_CARTELA.exe
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\obj\Debug\APP_CARTELA.pdb
+C:\Users\Aspire 5\Downloads\APP_CARTELA-main\APP_CARTELA-main\APP_CARTELA\obj\Debug\APP_CARTELA.exe.config
